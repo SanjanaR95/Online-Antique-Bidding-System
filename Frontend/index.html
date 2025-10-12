@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="./src/assets/favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BidFair — Online Antique Bidding System</title>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <script type="module" src="/src/main.jsx"></script>
+
+    <!-- Keep Flowise embed, but read from env -->
+    <script type="module">
+      const chatflowid = import.meta.env.VITE_FLOWISE_CHATFLOW_ID;
+      const apiHost = import.meta.env.VITE_FLOWISE_HOST;
+
+      if (chatflowid && apiHost) {
+        import("https://cdn.jsdelivr.net/gh/Yasir-Mukthar/FlowiseChat/dist/web.js")
+          .then(({ default: Chatbot }) => {
+            Chatbot.init({ chatflowid, apiHost });
+          })
+          .catch(() => {});
+      }
+    </script>
+  </body>
+</html>
