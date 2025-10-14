@@ -25,6 +25,7 @@ Note: Repo layout contains top-level Backend/ and Frontend/ directories.
 
 ## Monorepo Structure
 
+```
 Online-Antique-Bidding-System/
 ├─ Backend/ # Node/Express API (auth, auctions, bids, users)
 │ ├─ src/
@@ -47,6 +48,7 @@ Online-Antique-Bidding-System/
 │ └─ styles/ # tailwind.css, globals.css
 ├─ package.json
 └─ .env.example
+```
 
 ## Common Scripts
 
