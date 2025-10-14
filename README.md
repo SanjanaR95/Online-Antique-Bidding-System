@@ -26,27 +26,27 @@ Note: Repo layout contains top-level Backend/ and Frontend/ directories.
 ## Monorepo Structure
 
 Online-Antique-Bidding-System/
-├─ Backend/           # Node/Express API (auth, auctions, bids, users)
-│  ├─ src/
-│  │  ├─ config/      # db, env, logger
-│  │  ├─ models/      # User, Auction, Bid, Category, City, Notification
-│  │  ├─ controllers/ # auth, auctions, bids, admin
-│  │  ├─ routes/      # /api/v1/*
-│  │  ├─ middlewares/ # auth, error, rate-limit, validate
-│  │  └─ utils/       # helpers (tokens, email, uploads)
-│  ├─ package.json
-│  └─ .env.example
-└─ Frontend/          # React app (Vite + RTK + Router)
-   ├─ src/
-   │  ├─ app/         # App.tsx/js, main.tsx/js
-   │  ├─ features/    # auth, auction, category, city, user, payment
-   │  ├─ components/  # shared UI: Button, Modal, Table, Form controls
-   │  ├─ pages/       # Home, Listings, Detail, Bids, Profile, Admin/*
-   │  ├─ services/    # API client (axios), endpoints
-   │  ├─ store/       # root store, slices, persisted config
-   │  └─ styles/      # tailwind.css, globals.css
-   ├─ package.json
-   └─ .env.example
+├─ Backend/ # Node/Express API (auth, auctions, bids, users)
+│ ├─ src/
+│ │ ├─ config/ # db, env, logger
+│ │ ├─ models/ # User, Auction, Bid, Category, City, Notification
+│ │ ├─ controllers/ # auth, auctions, bids, admin
+│ │ ├─ routes/ # /api/v1/*
+│ │ ├─ middlewares/ # auth, error, rate-limit, validate
+│ │ └─ utils/ # helpers (tokens, email, uploads)
+│ ├─ package.json
+│ └─ .env.example
+└─ Frontend/ # React app (Vite + RTK + Router)
+├─ src/
+│ ├─ app/ # App.tsx/js, main.tsx/js
+│ ├─ features/ # auth, auction, category, city, user, payment
+│ ├─ components/ # shared UI: Button, Modal, Table, Form controls
+│ ├─ pages/ # Home, Listings, Detail, Bids, Profile, Admin/*
+│ ├─ services/ # API client (axios), endpoints
+│ ├─ store/ # root store, slices, persisted config
+│ └─ styles/ # tailwind.css, globals.css
+├─ package.json
+└─ .env.example
 
 ## Common Scripts
 
